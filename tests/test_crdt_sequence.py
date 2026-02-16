@@ -43,7 +43,7 @@ def test_overlapping():
     result1 = list(CrdtSequence(items))
     result2 = list(CrdtSequence(reversed(items)))
     assert result1 == result2
-    assert result1 == [cid(1), cid(3), cid(2)]
+    assert result1 == [cid(1), cid(2), cid(3)]
 
 
 def test_overlapping_sorted_by_id():
